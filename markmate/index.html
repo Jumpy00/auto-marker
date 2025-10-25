@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto Marker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <h1>📘 Auto Marker</h1>
+    <label class="theme-toggle">
+      <input type="checkbox" id="themeSwitch" />
+      <span class="slider"></span>
+    </label>
+  </header>
+
+  <!-- Image Upload -->
+  <label for="imageInput">Upload Student Answer Image:</label><br />
+  <input type="file" id="imageInput" accept="image/*" /><br />
+  <p id="imageName" class="file-name"></p>
+  <button onclick="scanImage()">🔍 Scan Image</button>
+  <div id="loading">Scanning image, please wait...</div>
+
+  <!-- PDF Upload -->
+  <label for="pdfInput">Upload Marking Scheme PDF:</label><br />
+  <input type="file" id="pdfInput" accept="application/pdf" /><br />
+  <p id="pdfName" class="file-name"></p>
+
+  <!-- OCR Output -->
+  <h3>Student Answer Text:</h3>
+  <div id="output"></div>
+
+  <!-- PDF Output -->
+  <h3>Marking Scheme Text:</h3>
+  <div id="pdfOutput"></div>
+
+  <!-- Feedback Output -->
+  <div id="feedbackBox" class="feedback-container"></div>
+
+  <!-- Script Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@2/dist/tesseract.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.10.377/pdf.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
